@@ -21,7 +21,7 @@ site/
 ├── index.html          # Currículo (resumo, experiência, formação,
 │                       #   idiomas, certificações, conhecimentos,
 │                       #   Análise de Incidentes)
-├── portfolio.html      # Projetos: Nexxus, Duka, Psicomasc + galeria de telas
+├── portfolio.html      # Projetos: Nexxus, Duka, Psicomasc
 ├── contatos.html       # Contatos e formulário
 ├── juliacurriculo.pdf   # Currículo em PDF (botão "Baixar CV")
 ├── css/                # glitche-basic, glitche-layout, orange (tema),
@@ -63,7 +63,7 @@ Edite a seção `.section.works` em `portfolio.html`. Cada projeto é um item `.
 
 Para adicionar um novo projeto, copie o bloco de um existente e ajuste. Os filtros funcionam por classe do item: `box-item sistemas` aparece no filtro "Sistemas" e `box-item web` em "Sites & Front-end". Mantenha ou crie classes iguais às dos `<input>` de filtro no topo.
 
-A galeria "Telas dos projetos" (abaixo dos cards) usa o mesmo padrão de `.box-item` com classe de categoria — é só copiar um bloco e trocar a imagem e o texto.
+Cada projeto é um card com imagem de capa, texto e botão de link (GitHub ou site), então quem visitar vê o projeto ao clicar — por isso a página não tem galeria de telas.
 
 ### Editar textos do currículo
 
