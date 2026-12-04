@@ -29,7 +29,9 @@ site/
 ├── js/
 │   └── glitche-scripts.js   # script principal (limpo, sem widgets do template)
 ├── fonts/              # Ionicons 2.0.1 + Roboto Mono (woff2 local)
-└── images/             # avatar, screenshots dos projetos, ícones
+└── images/             # foto de perfil + capas dos 3 projetos
+│                       #   (perfil.jpg, nexxus_banner.jpg,
+│                       #    duka_banner.jpg, psicomasc_banner.jpg)
 ```
 
 ## Como publicar
@@ -53,6 +55,18 @@ A foto é o elemento `.avatar` em `index.html` e já usa `images/perfil.jpg`:
 ```
 
 O CSS do `.avatar` está no `<style>` do próprio `index.html` (círculo de 100 px, `object-fit: cover`) — ajuste o tamanho e o `border-radius` ali se quiser.
+
+Dica: a foto é recortada em formato quadrado pelo `object-fit`. Para trocar por outra imagem, prefira uma foto quadrada (ou centralizada) para não perder a cabeça no círculo.
+
+### Trocar as capas dos projetos
+
+As capas estão em `images/`, uma por projeto:
+
+- `images/nexxus_banner.jpg` → card Nexxus
+- `images/duka_banner.jpg` → card Duka
+- `images/psicomasc_banner.jpg` → card Psicomasc
+
+Basta substituir o arquivo e manter o nome, ou mudar o `src` no `portfolio.html`. O padrão usado é **1400 × 788 px, JPG qualidade ~86** (fica em torno de 100 KB).
 
 ### Atualizar os projetos
 
