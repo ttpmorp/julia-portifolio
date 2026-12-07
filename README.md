@@ -29,9 +29,9 @@ site/
 ├── js/
 │   └── glitche-scripts.js   # script principal (limpo, sem widgets do template)
 ├── fonts/              # Ionicons 2.0.1 + Roboto Mono (woff2 local)
-└── images/             # foto de perfil + capas dos 3 projetos
-│                       #   (perfil.jpg, nexxus_banner.jpg,
-│                       #    duka_banner.jpg, psicomasc_banner.jpg)
+└── images/             # foto de perfil + capas dos 4 projetos
+│                       #   (perfil.jpg, nexxus_banner.jpg, duka_banner.jpg,
+│                       #    psicomasc_banner.jpg, faccpass_banner.jpg)
 ```
 
 ## Como publicar
@@ -65,6 +65,7 @@ As capas estão em `images/`, uma por projeto:
 - `images/nexxus_banner.jpg` → card Nexxus
 - `images/duka_banner.jpg` → card Duka
 - `images/psicomasc_banner.jpg` → card Psicomasc
+- `images/faccpass_banner.jpg` → card FaccPass
 
 Basta substituir o arquivo e manter o nome, ou mudar o `src` no `portfolio.html`. O padrão usado é **1400 × 788 px, JPG qualidade ~86** (fica em torno de 100 KB).
 
